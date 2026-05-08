@@ -1,7 +1,5 @@
 package com.scheduler.service;
 
-import com.scheduler.model.Course;
-
 import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.HashMap;
@@ -9,6 +7,8 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Map;
 import java.util.Set;
+
+import com.scheduler.model.Course;
 
 public class SchedulePlanner {
     private final CourseManager courseManager;
@@ -61,7 +61,7 @@ public class SchedulePlanner {
             int currentCredits = 0;
 
             for (Course candidate : available) {
-                if (currentCredits + candidate.getCredits() > maxCreditsPerSemester) {
+                if (currentCredits > 0 && currentCredits + candidate.getCredits() > maxCreditsPerSemester) {
                     continue;
                 }
                 if (ConflictChecker.hasConflictWithAny(candidate, semester)) {

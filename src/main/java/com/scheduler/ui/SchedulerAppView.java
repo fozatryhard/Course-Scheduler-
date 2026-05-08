@@ -974,7 +974,6 @@ public class SchedulerAppView {
             }
             scheduleSlotItems.add(normalized);
             sortScheduleSlotItems();
-            renderCourseSchedulePreviewFromStrings(scheduleSlotItems);
         } catch (Exception ex) {
             showAlert(Alert.AlertType.ERROR, "Slot Failed", ex.getMessage());
         }
@@ -987,7 +986,6 @@ public class SchedulerAppView {
             return;
         }
         scheduleSlotItems.remove(selected);
-        renderCourseSchedulePreviewFromStrings(scheduleSlotItems);
     }
 
     private void clearScheduleBuilder() {

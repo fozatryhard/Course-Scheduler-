@@ -12,23 +12,13 @@
     -fx-border-width: 0 1 0 0;
 }
 
-.brand-badge {
-    -fx-background-color: rgba(99, 102, 241, 0.18);
-    -fx-text-fill: #c7d2fe;
-    -fx-font-size: 11px;
-    -fx-font-weight: 700;
-    -fx-padding: 6 10 6 10;
-    -fx-background-radius: 999;
-}
-
 .brand-title {
     -fx-text-fill: white;
     -fx-font-size: 26px;
     -fx-font-weight: 800;
 }
 
-.brand-subtitle,
-.sidebar-footer {
+.brand-subtitle {
     -fx-text-fill: #8ea0c0;
     -fx-font-size: 12px;
     -fx-line-spacing: 3px;
@@ -336,25 +326,6 @@
     -fx-font-size: 11px;
 }
 
-.dialog-pane-dark {
-    -fx-background-color: #111a2d;
-}
-
-.dialog-pane-dark .header-panel {
-    -fx-background-color: #0f172a;
-}
-
-.dialog-pane-dark .header-panel .label,
-.dialog-pane-dark .content.label {
-    -fx-text-fill: #eef3fb;
-}
-
-.dialog-pane-dark .button {
-    -fx-background-color: linear-gradient(to right, #4f46e5, #2563eb);
-    -fx-text-fill: white;
-    -fx-background-radius: 12;
-}
-
 .notification-stack {
     -fx-alignment: top-right;
 }
@@ -483,7 +454,6 @@
     -fx-padding: 9 12 9 12;
 }
 
-
 .page-scroll {
     -fx-fit-to-width: true;
 }
@@ -515,10 +485,6 @@
     -fx-min-height: 660;
 }
 
-.sticky-card {
-    -fx-background-insets: 0;
-}
-
 .planner-semester-card {
     -fx-padding: 16;
 }
@@ -527,49 +493,18 @@
     -fx-padding: 2 0 6 0;
 }
 
-
-.content-scroll {
-    -fx-background-color: transparent;
-    -fx-background: transparent;
-    -fx-border-color: transparent;
-}
-
-.content-scroll > .viewport {
-    -fx-background-color: transparent;
-}
-
-.content-scroll .scroll-bar:horizontal,
 .table-view .scroll-bar:horizontal {
     -fx-background-color: transparent;
 }
 
-.content-scroll .scroll-bar:horizontal .thumb,
 .table-view .scroll-bar:horizontal .thumb {
     -fx-background-color: rgba(148, 163, 184, 0.35);
     -fx-background-radius: 999;
 }
 
-.content-scroll .scroll-bar:horizontal .thumb:hover,
 .table-view .scroll-bar:horizontal .thumb:hover {
     -fx-background-color: rgba(148, 163, 184, 0.52);
 }
-
-.manager-workspace {
-    -fx-padding: 0 0 8 0;
-}
-
-.course-form-card {
-    -fx-padding: 16;
-}
-
-.course-form-card .action-button {
-    -fx-padding: 9 14 9 14;
-}
-
-.course-form-card .list-view {
-    -fx-background-insets: 0;
-}
-
 
 .course-manager-page {
     -fx-spacing: 16;
